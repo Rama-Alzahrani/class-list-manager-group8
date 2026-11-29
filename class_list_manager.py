@@ -52,5 +52,6 @@ def main():
     print("Sorted names:", sort_names(names))
     print("Names starting with A:", names_starting_with(names, "A"))
     print("Is Reem in the list?", search_name(names, "Reem"))
+    print("Names without duplicates:", remove_duplicates(names))
 
 main()
