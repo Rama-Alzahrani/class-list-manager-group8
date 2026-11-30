@@ -43,6 +43,17 @@ def remove_duplicates(names):
             unique_names.append(name)
 
     return unique_names
+
+# Written by: Joud (task: count vowels)
+def count_vowels(name):
+    vowels = "aeiou"
+    count = 0
+
+    for letter in name.lower():
+        if letter in vowels:
+            count += 1
+
+    return count
  
 def main():
     print("Welcome to the Class List Manager!")
@@ -53,5 +64,6 @@ def main():
     print("Names starting with A:", names_starting_with(names, "A"))
     print("Is Reem in the list?", search_name(names, "Reem"))
     print("Names without duplicates:", remove_duplicates(names))
+    print("Number of vowels in Sara:", count_vowels("Sara"))
 
 main()
